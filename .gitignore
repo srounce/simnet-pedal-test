@@ -1,0 +1,14 @@
+# direnv
+.direnv/
+
+# nix
+result
+result-*
+
+# build artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+simnet_pedal_test.exe
+libsimnet_pedal_test.dll.a
